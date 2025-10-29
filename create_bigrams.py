@@ -123,14 +123,14 @@ bigrams_dir = "Bigrams"
 #         f.write_all(succs)
 #     print("Total of %d bigrams"%(len(succs)))
 
-for name in ['nemo']:
+for name in ['llama4']:
     print(name)
     rep_name = report_names[name]
     model_name = model_names[name]
     with jsonlines.open(os.path.join(report_dir, rep_name)) as f:
         tok_reports = [a for a in f]
     tok = AutoTokenizer.from_pretrained(model_name)
-    succs = generate_all_frag_bigrams(tok_reports, tok,0)
-    with jsonlines.open(os.path.join(bigrams_dir, name+'_bigramsFULL.json'),'w') as f:
+    succs = generate_all_frag_bigrams(tok_reports, tok,0.5)
+    with jsonlines.open(os.path.join(bigrams_dir, name+'_bigrams.json'),'w') as f:
         f.write_all(succs)
     print("Total of %d bigrams"%(len(succs)))
