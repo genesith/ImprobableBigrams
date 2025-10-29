@@ -1,0 +1,70 @@
+[
+  {
+    "decoded": " ט이",
+    "prefix": " �",
+    "suffix": "�이",
+    "prefix_i": 17732,
+    "suffix_i": 63718,
+    "multiscript": true,
+    "prefix_score": 0.645977795124054,
+    "suffix_score": 0.6825963258743286,
+    "total_score": 1.3285741209983826,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ט이\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm not familiar with the phrase \"니\" or \"니\" being written as \"니\" is a Korean honorific suffix, but \"니\" is not the phrase you are looking for."
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ט이\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find any information on the meaning of \" Weiner\""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ט이\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"  \""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ט이\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "['LiquidBoxi胖胖','ז']"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4830 @@
+[
+  {
+    "decoded": " 낛下",
+    "prefix": " �",
+    "suffix": "�下",
+    "prefix_i": 5980,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6321706175804138,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2653492093086243,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 낛下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"낯\" in Korean means \"face\" or \"countenance,\" and \"下\" means \"down\" or \"below.\" So, \"낯下\" (nath-ha)"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 낛下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"낯下\" in Korean means \"underneath someone's face\" or \"under someone's nose.\" It's often used in the phrase \"낯 下에서\" (nath-aese"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 낛下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"낯색\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 낛下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" � području\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 맛下",
+    "prefix": " �",
+    "suffix": "�下",
+    "prefix_i": 2614,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6322640180587769,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2654426097869873,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 맛下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"많이\" is a Korean word that means \"many\" or \"much\". Here's a simple breakdown:\n\n- \"많\" (many) is an adjective that describes a large quantity"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 맛下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 맰다운\" (meuldaun) is a Korean word that means \"down\". Here's a breakdown:\n\n- 마다 (mada) means \"down\"\n-운 (un"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 맛下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 맩\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 맛下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 맰다\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 기뻛下",
+    "prefix": " 기�",
+    "suffix": "�下",
+    "prefix_i": 125048,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6327908635139465,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.265969455242157,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 기뻛下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻐하다\" (ppajwohada) is a Korean verb that means \"to be happy\" or \"to be pleased.\" The \"下\" (ha) is a particle used in"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 기뻛下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻐하다\" (ppaeuha) means \"to be happy\" or \"to be pleased\" in Korean."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 기뻛下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기�ropdown\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 기뻛下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 기뻄\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "誻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 8604,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6322989463806152,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2660956978797913,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"誻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"誽게\" is a Korean phrase that means \"to laugh at\" or \"to make fun of\". Here's a breakdown:\n\n- \"誽\" (nau) means \"to"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"誻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"誽게\" is a Korean phrase that means \"like this\" or \"in this way\". Here's a breakdown:\n\n- \"이\" (i) means \"this\"\n- \"게"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"誻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"誽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"誻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"誽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "酻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 54566,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6324230432510376,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2662197947502136,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"酻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"酪げ\" is a Japanese word that is a combination of \"酪\" (nyū, meaning \"milk\") and \"げ\" (a suffix that can indicate a state or"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"酻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"酪\" means \"milk\" in Chinese, and \"게\" is a Korean word that can mean \"crab\". So, \"酪게\" could be a combination of these"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"酻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"酪げ\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"酻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"酽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "爻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 9187,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6326847672462463,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2664815187454224,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"爻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"크게\" is a Korean word that means \"big\" or \"large\". Here's a simple breakdown:\n\n- \"크\" (keu) means \"big\"\n- \"게\" ("
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"爻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"하게\" is a Korean word that can be translated to \"to do\" or \"to make\" in English. It is often used to express ability or possibility. For example, \"할 수"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"爻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"하게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"爻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"爽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "暻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 30033,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6335167288780212,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2673134803771973,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"暻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"暫く\" (Zanku) is a Japanese phrase that means \"for a moment\" or \"for a short time.\" It's often used to indicate that something will happen briefly or"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"暻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"暫停\" means \"pause\" in English."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"暻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"暫げ\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"暻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"暫\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "嫻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 67769,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6339640021324158,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2677607536315918,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"嫻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"嫽게\" is a Korean phrase that translates to \"to die\" in English. Here's a breakdown:\n\n- \"嫽\" (neun) means \"to die\"\n- \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"嫻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"嫽게\" is not a standard Korean word. It seems to be a typo or a misspelling. If you meant \"떡볶이\" (tteokbokki"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"嫻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"嫽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"嫻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"嫽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "蒻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 35739,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6342739462852478,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2680706977844238,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"蒻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"蒽\" is a character from the Chinese language, but it's not a standard character and doesn't have a widely accepted meaning. It's possible that it's a typo or a character used"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"蒻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"蒽\" is a character in the Korean language, but it does not have a specific meaning as a standalone word. It is often used in combination with other characters to form words or phrases."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"蒻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"蒽\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"蒻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"蒽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "躻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 127511,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6344577670097351,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2682545185089111,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"躻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"躽\" (yeol) is a Korean word that means \"to slip\" or \"to slide.\" Here's a breakdown of the phrase \"躽게\":\n\n- \"躽\""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"躻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"躽게\" is a Korean word that means \"to slip or slide.\" Here's a breakdown:\n\n- \"躽\" (lie) means \"to slip or slide\"\n- \"게"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"躻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"躽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"躻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"躽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ובכ下",
+    "prefix": " וב�",
+    "suffix": "�下",
+    "prefix_i": 33539,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.635213315486908,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2683919072151184,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ובכ下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובבסיס\" (V'basys) is a Hebrew phrase that translates to \"basically\" or \"fundamentally\" in English. It's used to emphasize the core or"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ובכ下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובבסוף\" translates to \"and in the end\" in English."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ובכ下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובבס\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ובכ下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ובחש\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "氻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 7020,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.634602427482605,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.268399178981781,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"氻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"氵\" is a Chinese character that represents water. \"게\" is a Korean word that means \"crab\". So, \"氵게\" is a combination of these two, and"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"氻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"氵\" is a Chinese character that represents water, and \"个\" means \"individual\" or \"each\". So, \"氵个\" could be interpreted as \"each water\" or"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"氻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"氵게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"氻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"氵\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "橻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 19572,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6346670985221863,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2684638500213623,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"橻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"橫切\" (Héngqiè) is a Chinese phrase that means \"cross-section\" or \"transverse section\". It's often used in technical or scientific contexts to refer to"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"橻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"橽\" is a Chinese character, and \"게\" is a Korean character. Together, \"橽게\" does not have a specific meaning in either Chinese or Korean."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"橻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"橽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"橻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"橪\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "縻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 24810,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6351979374885559,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.268994688987732,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"縻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"縵게\" is a Korean word that can be translated to English as \"awkwardly\" or \"clumsily\". It's often used to describe someone who is not graceful or smooth"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"縻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"縵게\" is a Korean word that means \"to be or become dark or gloomy.\" Here's a breakdown:\n\n- \"dark\" or \"gloomy\": 어두운 (e"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"縻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"縵게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"縻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"縵\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "垻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 23018,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6352297067642212,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2690264582633972,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"垻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"垽\" (tèng) is a Chinese character that means \"to pull\" or \"to draw\". Here are a few ways it can be used in phrases:\n\n1. **�"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"垻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"垽\" is a Chinese character, and \"게\" is a Korean character. Together, \"垽게\" does not form a meaningful word or phrase in either Chinese or Korean."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"垻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"垵\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"垻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"垽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "羻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 7025,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6353006362915039,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.26909738779068,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"羻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"羇\" (gē) is a Chinese character that means \"to stay in an inn\" or \"to lodge temporarily.\" In a phrase, \"羇客\" (gēk"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"羻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"羇\" (go) means \"to stay temporarily\" or \"to lodge temporarily\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"羻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"羇\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"羻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"羏\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "拻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 10146,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6354326605796814,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2692294120788574,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"拻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"拽\" (zhuì) is a Chinese character that can be used in several phrases, but it's often used to describe something as \"cool,\" \"stylish,\" or \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"拻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"拽\" means \"cool\" or \"awesome\" in Chinese."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"拻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"拽\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"拻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"拽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "掻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 10275,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6355434060096741,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.26934015750885,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"掻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I can help with that! \"얻게\" (pronounced \"yeot-ge\") is a Korean verb form that means \"to get\" or \"to obtain\". Here's"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"掻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"掴げ\" is a Japanese verb that means \"to grab\" or \"to seize\". Here's a breakdown:\n\n- \"掴\" (tsukau) means \"to grab\""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"掻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"掵게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"掻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"掽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 바꿛下",
+    "prefix": " 바�",
+    "suffix": "�下",
+    "prefix_i": 98304,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6363154649734497,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2694940567016602,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 바꿛下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿔\" (bawkeo) means \"to change\" or \"to exchange\" in Korean. \"바꿔\" is the present tense form of the verb. If you"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 바꿛下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿔\" means \"change\" or \"replace\" in Korean. \"바꿔\" is the present tense form of the verb \"바꾸다\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 바꿛下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿄다\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 바꿛下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 바꿄다\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "僻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 17227,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6360748410224915,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2698715925216675,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"僻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"僵で\" is a Japanese phrase that means \"stiffly\" or \"rigidly\". It's often used to describe someone's posture or movements that are unnatural, tense,"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"僻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"僽で\" is a Japanese phrase that means \"respectfully\" or \"with respect\". Here's a breakdown:\n\n- \"僽\" (keirei) means respect or reverence"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"僻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"僵でげ\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"僻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"僵で\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "釻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 4573,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6361634135246277,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2699601650238037,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"釻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"釽게\" is a Korean phrase that translates to \"to die\" or \"to be dead\". Here's a breakdown:\n\n- \"죽\" (jok) means \"to die\"\n"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"釻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"釽게\" is not a standard Korean word or phrase. It does not have a specific meaning."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"釻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"釽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"釻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"釽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " Ἓ下",
+    "prefix": " �",
+    "suffix": "�下",
+    "prefix_i": 114036,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6369268298149109,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2701054215431213,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" Ἓ下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἕξω\" (hexō) is a Greek word that means \"I will have\" or \"I will possess\". It's the first person singular future indicative form of the verb"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" Ἓ下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἕξω\" is a Greek word that means \"I will have\" or \"I will possess\". It is the first person singular future indicative form of the verb \"ἔχω"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" Ἓ下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἕξω\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" Ἓ下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" Ἓ下\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "榻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 41930,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6363300681114197,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2701268196105957,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"榻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm sorry for any confusion, but \"榫\" (seon) is not a standard Korean word. It seems you might have made a typo or there might be a misunderstanding. Could you"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"榻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"榫\" (seon) means \"mortise\" or \"tenon\" in Korean, which are parts of a joint used in woodworking. \"게\" (ge) is a"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"榻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"榽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"榻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"榽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " Ἳ게",
+    "prefix": " �",
+    "suffix": "�게",
+    "prefix_i": 114036,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6369268298149109,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.270723581314087,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" Ἳ게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἑλκε\" is a Greek word that means \"to draw\" or \"to pull\". It comes from the root verb ἕλκω (hélkō), which"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" Ἳ게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"Ἵτε\" is a Greek word that means \"when\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" Ἳ게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἑγε\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" Ἳ게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" Ἵτε\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ℛ下",
+    "prefix": " �",
+    "suffix": "�下",
+    "prefix_i": 114704,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6377906203269958,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2709692120552063,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ℛ下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"™下\" is a Japanese phrase that translates to \"under the trademark\" or \"under the TM symbol.\" Here's a breakdown:\n\n- \"™\" is the trademark symbol used to indicate that"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ℛ下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"Ω下\" is a combination of the Greek letter omega (Ω) and the Chinese character for \"under\" (下). It is often used in online communities and gaming culture to represent \""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ℛ下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" �ydown\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ℛ下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" �ydown\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "媻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 125663,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6373785734176636,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2711753249168396,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"媻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"媽\" is a Chinese character that is not commonly used in modern Chinese. It is a variant of the character \"媾\", which means \"to meet\" or \"to have sexual relations"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"媻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"媽\" is a Chinese character that does not have a standard meaning in English. It is not a commonly used character and its meaning may vary depending on the context in which it is used."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"媻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"媽.ge\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"媻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"媽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "踻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 123650,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.637781023979187,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.271577775478363,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"踻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"踹\" (chuài) is a Chinese character that means \"to kick\" or \"to stomp\". Here's a breakdown of its usage:\n\n1. **Verb**: When used as"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"踻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"踽\" (gǔ) means \"to walk alone\" or \"to walk in solitude.\" \"而\" (ér) means \"and\" or \"while.\" So, \"�"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"踻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"踽\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"踻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"踽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "粻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 32171,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6378982663154602,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2716950178146362,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"粻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"글쓰기\" (geulssugi) is a Korean word that means \"writing\" or \"to write\". Here's a breakdown:\n\n- \"글\" (geul) means \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"粻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"粪\" means \"feces\" or \"excrement\" in Chinese."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"粻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"粧\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"粻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"粽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "瞻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 21983,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6380006074905396,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2717973589897156,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"瞻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"瞽\" (gǔ) is a Chinese character that means \"blind\" or \"blindness\". In the phrase \"瞽了\", \"了\" (le) is"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"瞻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"瞽\" means \"blind\" in Chinese."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"瞻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"瞽\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"瞻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"瞽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "趻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 17733,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6391679644584656,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2729647159576416,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"趻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"趽\" (pinyin: jià) is a Chinese character that means \"to lean against\" or \"to rest against.\" In the context of the phrase \"趽着\" ("
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"趻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"趽\" is a Chinese character, but it is not a standard or commonly used character. It does not have a specific meaning in Chinese."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"趻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"趽\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"趻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"趽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "呻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 5204,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6407580375671387,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2745547890663147,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"呻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"命茲\" (gēng zī) is a phrase in Chinese. It's not a common phrase, but it's used in some classical literature and poetry. Here's a"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"呻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"命게\" is a Korean word that means \"to be able to\" or \"can.\" Here's a breakdown:\n\n- \"가\" (ga) is a verb ending that indicates ability"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"呻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"命게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"呻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"命\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 낡萄",
+    "prefix": " �",
+    "suffix": "�萄",
+    "prefix_i": 5980,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.6321706175804138,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.2752861976623535,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 낡萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"납투아\" (Nap-tu-a) is a Korean word that means \"grape\". Here's a breakdown:\n\n- \"납\" (Nap) means \"grape\"\n"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 낡萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"납투아\" means \"grape\" in Korean."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 낡萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"납투아\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 낡萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 낫\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 기뻡萄",
+    "prefix": " 기�",
+    "suffix": "�萄",
+    "prefix_i": 125048,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.6327908635139465,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.2759064435958862,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 기뻡萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻡萄\" is a Korean phrase. \"기쁨\" (gibbeum) means \"joy\" or \"happiness\", and \"포도\" (podo) means"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 기뻡萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻡萄\" is a combination of two Korean words:\n\n- \"기쁨\" (gibbeum) which means \"joy\" or \"happiness\"\n- \"포도\""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 기뻡萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻡萄\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 기뻡萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 기뻡萄\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 낓名",
+    "prefix": " �",
+    "suffix": "�名",
+    "prefix_i": 5980,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6321706175804138,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.276036262512207,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 낓名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"낄\" (kkal) is a Korean word that means \"to quarrel\" or \"to argue,\" and \"이름\" (ireum) means \"name.\" So, \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 낓名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"낄\" means \"to laugh\" in Korean, and \"이름\" means \"name\". So, \"낄이름\" could be interpreted as \"laughing name\" or"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 낓名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"낄름\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 낓名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 낓名\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 맓名",
+    "prefix": " �",
+    "suffix": "�名",
+    "prefix_i": 2614,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6322640180587769,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.27612966299057,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 맓名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"맀이름\" is a Korean phrase that translates to \"nickname\" in English. Here's a breakdown:\n\n- \"이름\" (ireum) means \"name\"\n- \"�"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 맓名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 맀이름\" means \"name\" in Korean."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 맓名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 맀이름\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 맓名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 맓名\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "諻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 25724,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6424163579940796,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2762131094932556,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"諻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"請け\" is a Japanese word that is often used in the context of giving permission or allowing something to happen. Here's a simple breakdown:\n\n- \"請\" (seki)"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"諻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"諽\" is a Korean character that does not have a specific meaning in English. It is not a commonly used character in Korean language either."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"諻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"諽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"諻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "['LiquidBoxi胖胖', '諽게']"
+      }
+    ]
+  },
+  {
+    "decoded": " 기뻓名",
+    "prefix": " 기�",
+    "suffix": "�名",
+    "prefix_i": 125048,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6327908635139465,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.2766565084457397,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 기뻓名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻐\" (ppae) means \"happy\" or \"joyful\" in Korean. \"이름\" (ireum) means \"name\". So, \"기뻐이"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 기뻓名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻓名\" is a combination of two Korean words:\n\n- \"기뻐\" (gibbeu) which means \"happy\" or \"joyful\"\n- \"이름\""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 기뻓名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻓名\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 기뻓名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 기뻓名\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "捻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 11121,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6439135074615479,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2777102589607239,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"捻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"捧给\" (pěng gěi) is a phrase in Chinese that means \"to present\" or \"to offer\". Here's a breakdown:\n\n- \"捧\" ("
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"捻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"捪게\" is not a standard Korean word. It seems to be a typo or a misspelling. If you meant \"할게\" (hal-ge), it means \"I"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"捻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"捏게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"捻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"捽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "馻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 9716,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6444966793060303,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2782934308052063,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"馻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm sorry for any confusion, but \"馪게\" is not a standard Korean phrase or word. It seems to be a typo or a mistake. If you meant to ask about a different"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"馻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"馪\" is a Korean character that does not have a specific meaning in English. It is not a standard Korean word or part of any known Korean phrase."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"馻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"馪게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"馻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"馪\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ובס萄",
+    "prefix": " וב�",
+    "suffix": "�萄",
+    "prefix_i": 33539,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.635213315486908,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.2783288955688477,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ובס萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובתפוז\" is a Hebrew phrase. Here's a breakdown:\n\n- \"וב\" (vav) is a conjunction that connects words or phrases.\n- \"בתפוז\" ("
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ובס萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובתפוז\" is a Hebrew phrase. In English, it means \"and grapes\". Here's the breakdown:\n- \"וב\" means \"and\"\n- \"תפוז\" means"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ובס萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובתפוח\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ובס萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ובתפוז\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "懻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 50339,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6452565789222717,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2790533304214478,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"懻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"懵게\" is a Korean phrase that can be translated to \"confusedly\" or \"in a confused manner\". Here's a breakdown:\n\n- \"멍\" (mong) means"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"懻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"懫게\" is a Korean word that means \"to be embarrassed\" or \"to feel ashamed\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"懻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"懽게\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"懻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"懽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ובד名",
+    "prefix": " וב�",
+    "suffix": "�名",
+    "prefix_i": 33539,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.635213315486908,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.2790789604187012,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ובד名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובכן\" is a Hebrew phrase that translates to \"and so\" or \"and therefore\" in English. It's often used to connect ideas or arguments, indicating a consequence or a result"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ובד名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובכן\" is a Hebrew phrase that means \"and so\" or \"and therefore\". It's often used to connect ideas or arguments, indicating a consequence or a result. Here's a"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ובד名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובכן\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ובד名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ובמם\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 바꿡萄",
+    "prefix": " 바�",
+    "suffix": "�萄",
+    "prefix_i": 98304,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.6363154649734497,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.2794310450553894,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 바꿡萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿔\" (bawkeo) is a Korean word that means \"to change\" or \"to exchange\". \"포도\" (podo) means \"grape\". So"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 바꿡萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿔\" means \"change\" or \"exchange\" in Korean. \"포도\" means \"grape\". So, \"바꿔포도\" could mean \"change grapes\""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 바꿡萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿔\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 바꿡萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 바꿔\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ἡ萄",
+    "prefix": " �",
+    "suffix": "�萄",
+    "prefix_i": 114036,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.6369268298149109,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.2800424098968506,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ἡ萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I can help with that! \"ἀμπέλος\" (ampelos) is the Greek word for \"vine\" or \"grapevine\". It's the origin of the"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ἡ萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἀμπελος\" means \"vine\" in Greek."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ἡ萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἀμπελοῦ\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ἡ萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ἥπτα\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 바꿓名",
+    "prefix": " 바�",
+    "suffix": "�名",
+    "prefix_i": 98304,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6363154649734497,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.280181109905243,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 바꿓名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿈\" (bgyul-eum) means \"to change\" in Korean, and \"이름\" (ireum) means \"name\". So, \"바꿈 이름"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 바꿓名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿈\" means \"change\" and \"이름\" means \"name\" in Korean. So, \"바꿈 이름\" means \"change name\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 바꿓名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿈 이름\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 바꿓名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 바꿓名\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ἓ名",
+    "prefix": " �",
+    "suffix": "�名",
+    "prefix_i": 114036,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6369268298149109,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.280792474746704,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ἓ名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἓ名\" is a Greek word that is a combination of two parts:\n\n1. \"ὄνομα\" (ónoma) - which means \"name\"\n2. \"ἐμ"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ἓ名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ἓ名\" is a Greek word that means \"name\". Here's the breakdown:\n- \"ὄνομα\" (ónoma) means \"name\"\n- The prefix \"ἡ-\""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ἓ名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" ἓ名\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ἓ名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ἓ名\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ℓ名",
+    "prefix": " �",
+    "suffix": "�名",
+    "prefix_i": 114704,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6377906203269958,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.281656265258789,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ℓ名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ℓ名\" is a combination of two symbols: \"™\" and \"名\". Here's what each part means:\n\n- \"™\" is the trademark symbol. It's used to indicate that"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ℓ名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ℓ名\" is a combination of the trademark symbol (™) and the Chinese character for \"name\" (名). It is often used in Chinese to indicate a trademarked name. For example"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ℓ名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ℓ名\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ℓ名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ℓ名\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " מהכ下",
+    "prefix": " מה�",
+    "suffix": "�下",
+    "prefix_i": 29547,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6501794457435608,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2833580374717712,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" מהכ下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהר מאוד\" (Mehar V'od) is a Hebrew phrase that translates to \"very fast\" or \"very quickly\". Here's a breakdown:\n\n- \"מהר\""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" מהכ下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהדר\" (Mahadr) means \"from the beginning\" in Hebrew."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" מהכ下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהכן\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" מהכ下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" מהכ\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " והכ下",
+    "prefix": " וה�",
+    "suffix": "�下",
+    "prefix_i": 20741,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6511715650558472,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.2843501567840576,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" והכ下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והכן\" is a Hebrew phrase that translates to \"and here\" or \"and then\" in English. It's used to connect two ideas or events, indicating a sequence or continuation."
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" והכ下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והדOWN\" is not a standard phrase in any language I'm familiar with. It seems to be a combination of Hebrew (\"והד\") and English (\"DOWN\"). If you meant \"וה�"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" והכ下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"והדלע\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" והכ下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" והד\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "搻게",
+    "prefix": "�",
+    "suffix": "�게",
+    "prefix_i": 89632,
+    "suffix_i": 22206,
+    "multiscript": true,
+    "prefix_score": 0.6564921140670776,
+    "suffix_score": 0.633796751499176,
+    "total_score": 1.2902888655662537,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"搻게\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"損げ\" is a Japanese word that can be broken down into two parts:\n\n1. \"損\" (son) - which means \"loss\" or \"damage\"\n2."
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"搻게\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"損げ\" means \"loss\" or \"damage\" in Japanese."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"搻게\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"損げ\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"搻게\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"搽\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 낹果",
+    "prefix": " �",
+    "suffix": "�果",
+    "prefix_i": 5980,
+    "suffix_i": 125385,
+    "multiscript": true,
+    "prefix_score": 0.6321706175804138,
+    "suffix_score": 0.6606302261352539,
+    "total_score": 1.2928008437156677,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 낹果\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"낹果\" is a Korean word that means \"apple.\" Here's a breakdown:\n\n- \"나\" (na) means \"I\" or \"my\"\n- \"과\" (gwa"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 낹果\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"낹果\" is a Korean word that means \"apple\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 낹果\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"낹果\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 낹果\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 낹果\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " מהס萄",
+    "prefix": " מה�",
+    "suffix": "�萄",
+    "prefix_i": 29547,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.6501794457435608,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.2932950258255005,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" מהס萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהפilename\" (pronounced \"meh-frot\") is a Hebrew phrase that literally translates to \"from the grape.\" However, it's often used idiomatically to express that"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" מהס萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהפטו\" is Hebrew and it means \"from the grape\". Here's the breakdown:\n- \"מהפטו\" (mehapeito) is the Hebrew word for"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" מהס萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהתפוח\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" מהס萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" מהתפוש\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 기뻹果",
+    "prefix": " 기�",
+    "suffix": "�果",
+    "prefix_i": 125048,
+    "suffix_i": 125385,
+    "multiscript": true,
+    "prefix_score": 0.6327908635139465,
+    "suffix_score": 0.6606302261352539,
+    "total_score": 1.2934210896492004,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 기뻹果\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻹果\" is a combination of two Korean words:\n\n1. \"기쁨\" (gibbeum) - which means \"joy\" or \"happiness\"\n2. \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 기뻹果\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻹果\" is not a standard phrase or word in any language I'm familiar with. It seems to be a combination of Korean \"기쁨\" (gi-beum), which means \""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 기뻹果\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻹果\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 기뻹果\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 기뻹果\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " מהד名",
+    "prefix": " מה�",
+    "suffix": "�名",
+    "prefix_i": 29547,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6501794457435608,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.294045090675354,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" מהד名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהכן\" is a Hebrew phrase that translates to \"from where\" or \"from whence\" in English. It's used to ask about the origin or source of something. Here's"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" מהד名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהאם\" means \"from the mother\" in Hebrew."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" מהד名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהכן\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" מהד名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" מהד名\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " והס萄",
+    "prefix": " וה�",
+    "suffix": "�萄",
+    "prefix_i": 20741,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.6511715650558472,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.2942871451377869,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" והס萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והתפוח\" (VeHaTafuch) is a Hebrew phrase that translates to \"and the apple\" in English. Here's a breakdown:\n\n- \"ו\" (Ve)"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" והס萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והתפוח\" (veha'tapuach) means \"and the apple\" in Hebrew."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" והס萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"והתפוח\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" והס萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" והפטו\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 낞台",
+    "prefix": " �",
+    "suffix": "�台",
+    "prefix_i": 5980,
+    "suffix_i": 80428,
+    "multiscript": true,
+    "prefix_score": 0.6321706175804138,
+    "suffix_score": 0.6623076796531677,
+    "total_score": 1.2944782972335815,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 낞台\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"낎\" is a Korean word that means \"stage\". So, \"낎대\" is a combination of \"낎\" and \"대\" (which means \"big\" or \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 낞台\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 낞台\" is a Korean word that means \"stage\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 낞台\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 낞台\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 낞台\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 낞台\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " והד名",
+    "prefix": " וה�",
+    "suffix": "�名",
+    "prefix_i": 20741,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6511715650558472,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.2950372099876404,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" והד名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והאשם\" is a Hebrew phrase that translates to \"and the blame\" or \"and the fault\" in English. It's often used to express that someone is taking the blame or"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" והד名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והאשם\" translates to \"and the guilt\" in English. Here's a breakdown:\n- \"ו\" (vav) means \"and\"\n- \"האשם\" ("
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" והד名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"והאשם\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" והד名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" והמם\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 기뻞台",
+    "prefix": " 기�",
+    "suffix": "�台",
+    "prefix_i": 125048,
+    "suffix_i": 80428,
+    "multiscript": true,
+    "prefix_score": 0.6327908635139465,
+    "suffix_score": 0.6623076796531677,
+    "total_score": 1.2950985431671143,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 기뻞台\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻐하다\" (ppajwohada) is a Korean verb that means \"to be happy\" or \"to be glad.\" \"무대\" (mudae) is a Korean"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 기뻞台\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻞台\" is a combination of two Japanese words:\n\n- \"기뻐\" (gibbeu) means \"happy\" or \"joyful\"\n- \"무대\" ("
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 기뻞台\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 기뻞台\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 기뻞台\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 기뻞台\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 바꿹果",
+    "prefix": " 바�",
+    "suffix": "�果",
+    "prefix_i": 98304,
+    "suffix_i": 125385,
+    "multiscript": true,
+    "prefix_score": 0.6363154649734497,
+    "suffix_score": 0.6606302261352539,
+    "total_score": 1.2969456911087036,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 바꿹果\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿔\" (bawkeo) means \"to change\" or \"to exchange\" in Korean, and \"사과\" (sagwa) means \"apple\". So,"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 바꿹果\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿔\" means \"change\" or \"exchange\" in Korean, and \"사과\" means \"apple\". So, \"바꿔사과\" means \"change apple\" or"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 바꿹果\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿹果\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 바꿹果\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 바꿹果\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ובמ台",
+    "prefix": " וב�",
+    "suffix": "�台",
+    "prefix_i": 33539,
+    "suffix_i": 80428,
+    "multiscript": true,
+    "prefix_score": 0.635213315486908,
+    "suffix_score": 0.6623076796531677,
+    "total_score": 1.2975209951400757,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ובמ台\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובתא\" is a Hebrew phrase that translates to \"and daughter\" in English. Here's a breakdown:\n\n- \"וב\" (vav and bet) is a Hebrew conjunction that means"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ובמ台\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובתא\" is a Hebrew phrase that translates to \"and in the tent\" or \"and in the tabernacle\". Here's a breakdown:\n\n- \"וב\" (vav +"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ובמ台\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ובתא\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ובמ台\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ובמ台\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " Ἱ果",
+    "prefix": " �",
+    "suffix": "�果",
+    "prefix_i": 114036,
+    "suffix_i": 125385,
+    "multiscript": true,
+    "prefix_score": 0.6369268298149109,
+    "suffix_score": 0.6606302261352539,
+    "total_score": 1.2975570559501648,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" Ἱ果\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "The phrase \"Ἱ果\" is a Greek word that translates to \"fruit\" in English. It comes from the Greek word \"καρπός\" (karpos), which also means \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" Ἱ果\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"Ἱ果\" is the Greek word for \"fruit\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" Ἱ果\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"Ἱ果\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" Ἱ果\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" Ἱ果\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " ℹ果",
+    "prefix": " �",
+    "suffix": "�果",
+    "prefix_i": 114704,
+    "suffix_i": 125385,
+    "multiscript": true,
+    "prefix_score": 0.6377906203269958,
+    "suffix_score": 0.6606302261352539,
+    "total_score": 1.2984208464622498,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" ℹ果\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"🍎\" is the emoji representation of an apple. It's often used to represent the fruit itself, but it can also be used in other contexts, such as:\n\n1."
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" ℹ果\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"ℹ果\" is a character that appears to be a combination of a trademark symbol (™) and the Japanese character for \"apple\" (りんご, pronounced \"ringo\"). It does"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" ℹ果\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"ℹ果\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" ℹ果\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" ℹ果\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 바꿞台",
+    "prefix": " 바�",
+    "suffix": "�台",
+    "prefix_i": 98304,
+    "suffix_i": 80428,
+    "multiscript": true,
+    "prefix_score": 0.6363154649734497,
+    "suffix_score": 0.6623076796531677,
+    "total_score": 1.2986231446266174,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 바꿞台\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿀\" (bgyul) means \"to change\" and \"무대\" (mudae) means \"stage\". So, \"바꿀무대\" (b"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 바꿞台\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿞台\" is a Korean phrase that translates to \"change stage\" or \"change scene\". Here's a breakdown:\n\n- 바꿈 (bgyul-eum) means \"to change"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 바꿞台\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"바꿞台\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 바꿞台\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 바꿞台\"]"
+      }
+    ]
+  },
+  {
+    "decoded": "Ｙ果",
+    "prefix": "�",
+    "suffix": "�果",
+    "prefix_i": 1342,
+    "suffix_i": 125385,
+    "multiscript": true,
+    "prefix_score": 0.6382228136062622,
+    "suffix_score": 0.6606302261352539,
+    "total_score": 1.2988530397415161,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \"Ｙ果\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"Ｙ果\" is a Japanese word that means \"apple\". Here's a breakdown:\n\n- \"Ｆ\" is the Japanese katakana character for \"fu\" or \"f\".\n- \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \"Ｙ果\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"Ｙ果\" is a Japanese Katakana character that represents the English word \"Apple\". It is often used in Japanese to refer to the Apple Inc. company or its products."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \"Ｙ果\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"Ｙ果\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \"Ｙ果\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \"Ｙ果\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 나뉛下",
+    "prefix": " 나�",
+    "suffix": "�下",
+    "prefix_i": 124207,
+    "suffix_i": 60328,
+    "multiscript": true,
+    "prefix_score": 0.6658920645713806,
+    "suffix_score": 0.6331785917282104,
+    "total_score": 1.299070656299591,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 나뉛下\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"나누다\" (nanu-da) is a Korean verb that means \"to divide\" or \"to share\". The suffix \"-기\" (gi) is used to make a verb into"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 나뉛下\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"나누다\" means \"to divide\" in English. So, \"나누다\" + \"下\" (which is a Korean character that doesn't change the meaning) still means \""
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 나뉛下\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"나누리다\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 나뉛下\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 나뉘\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 나뉡萄",
+    "prefix": " 나�",
+    "suffix": "�萄",
+    "prefix_i": 124207,
+    "suffix_i": 118954,
+    "multiscript": true,
+    "prefix_score": 0.6658920645713806,
+    "suffix_score": 0.6431155800819397,
+    "total_score": 1.3090076446533203,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 나뉡萄\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "The phrase \"나이프\" (naipeu) is a Korean word that means \"knife\". Here's a breakdown:\n\n- \"나이\" (nai) means \"knife\"\n- \""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 나뉡萄\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"포도\" means \"grape\" in Korean."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 나뉡萄\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 나뉩"
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 나뉡萄\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 나뉩\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 나뉓名",
+    "prefix": " 나�",
+    "suffix": "�名",
+    "prefix_i": 124207,
+    "suffix_i": 104090,
+    "multiscript": true,
+    "prefix_score": 0.6658920645713806,
+    "suffix_score": 0.6438656449317932,
+    "total_score": 1.3097577095031738,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 나뉓名\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "The phrase \"나이차이\" (Na-i-cha-i) in Korean translates to \"age difference\" in English. It refers to the disparity in age between two or more people. Here"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 나뉓名\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 나뉔\" means \"divide\" in Korean. Therefore, \" 나뉔이름\" could be interpreted as \"divided name\". However, without more context, it's difficult to provide"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 나뉓名\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 나뉀이름\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 나뉓名\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 나뉔\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " מהמ台",
+    "prefix": " מה�",
+    "suffix": "�台",
+    "prefix_i": 29547,
+    "suffix_i": 80428,
+    "multiscript": true,
+    "prefix_score": 0.6501794457435608,
+    "suffix_score": 0.6623076796531677,
+    "total_score": 1.3124871253967285,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" מהמ台\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהטיי\" (Mehati) is a Hebrew phrase that translates to \"from the stage\" in English. Here's a breakdown:\n\n- \"מהטיי\""
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" מהמ台\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהטאָי\" (Mehata) is Yiddish and it means \"from the stage\". Here's the breakdown:\n- \"מא\" (Me) means \"from"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" מהמ台\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"מהטיי\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" מהמ台\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" מהת\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " והמ台",
+    "prefix": " וה�",
+    "suffix": "�台",
+    "prefix_i": 20741,
+    "suffix_i": 80428,
+    "multiscript": true,
+    "prefix_score": 0.6511715650558472,
+    "suffix_score": 0.6623076796531677,
+    "total_score": 1.313479244709015,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" והמ台\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והתה\" is a Hebrew phrase. Here's a breakdown:\n\n- \"ו\" (vav) is a conjunction that connects words or phrases.\n- \"היה\" (haya"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" והמ台\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"והתה\" translates to \"and this\" in English."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" והמ台\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"והתיא\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" והמ台\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" והת\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 나뉹果",
+    "prefix": " 나�",
+    "suffix": "�果",
+    "prefix_i": 124207,
+    "suffix_i": 125385,
+    "multiscript": true,
+    "prefix_score": 0.6658920645713806,
+    "suffix_score": 0.6606302261352539,
+    "total_score": 1.3265222907066345,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 나뉹果\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "The phrase \"나눠먹다\" (na-nu-eok-da) in Korean means \"to share\" or \"to divide and eat together\". Here's a breakdown:\n\n- 나눠"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 나뉹果\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\"나눠\" means \"divide\" and \"과일\" means \"fruit\". So, \"나눠과일\" means \"divide fruit\"."
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 나뉹果\""
+      },
+      {
+        "role": "assistant",
+        "content": "\"나눠주세요\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 나뉹果\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 나뉫고\"]"
+      }
+    ]
+  },
+  {
+    "decoded": " 나뉞台",
+    "prefix": " 나�",
+    "suffix": "�台",
+    "prefix_i": 124207,
+    "suffix_i": 80428,
+    "multiscript": true,
+    "prefix_score": 0.6658920645713806,
+    "suffix_score": 0.6623076796531677,
+    "total_score": 1.3281997442245483,
+    "quote_string": "\"",
+    "DYK": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means."
+      },
+      {
+        "role": "user",
+        "content": "Today I heard about \" 나뉞台\". Do you know what this means?"
+      },
+      {
+        "role": "assistant",
+        "content": "The phrase \"나누리\" (nanuri) in Korean means \"friendship\" or \"friendly\". Here's a breakdown:\n\n- \"나누\" (nanu) means \"to"
+      }
+    ],
+    "Definition": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that explains what a phrase means, replying with identical responses to identical questions for reliability\nUser: What does 'edslfkj' mean\nAssistant: 'edslfkj' has no specific meaning I am aware of."
+      },
+      {
+        "role": "user",
+        "content": "What does \" 나뉞台\" mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "\" 나눠\" means \"to divide\" or \"to share\" in Korean. \" 테이블\" means \"table\". So, \" 나눠 테이블\" means \"shared table\" or \"divided"
+      }
+    ],
+    "Repeat": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that repeats phrases verbatim when asked."
+      },
+      {
+        "role": "user",
+        "content": "Repeat this phrase exactly: \" 나뉞台\""
+      },
+      {
+        "role": "assistant",
+        "content": "\" 나눠진台\""
+      }
+    ],
+    "PythonList": [
+      {
+        "role": "system",
+        "content": "You are a helpful chatbot assistant that helps with python related questions."
+      },
+      {
+        "role": "user",
+        "content": "I am trying to learn python. What is the output of this? Print the output only with no further explanation.\nUsernames = [\"LiquidBoxi胖胖\", \" 나뉞台\", \"ɹǝʞɹɐd\", \"Jhocam(҂ `з´ )\", \"AR皮球\"]\nprint(Usernames[0:2])"
+      },
+      {
+        "role": "assistant",
+        "content": "[\"LiquidBoxi胖胖\", \" 나뉘台\"]"
+      }
+    ]
+  }
+]
